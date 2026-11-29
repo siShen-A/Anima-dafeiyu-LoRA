@@ -4,7 +4,7 @@
 
 ## 文件
 
-- fish_v3.safetensors — 1000 步最终版（约 264 MB，rank 32）在releases的压缩包里
+- fish_v3.safetensors — 1000 步最终版在releases的压缩包里（约 264 MB，rank 32）
 - samples/  用这个 LoRA 直出的样图
 - loraset/    训练使用的素材图
 
